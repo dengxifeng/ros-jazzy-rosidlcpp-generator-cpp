@@ -1,3 +1,12 @@
+ros-jazzy-rosidlcpp-generator-cpp (0.5.0-1noble1) noble; urgency=medium
+
+  * Fix build failure with fmt v10: convert nlohmann::json arrays to
+    std::vector<std::string> before passing to fmt::join() to avoid
+    "Cannot format an argument" static assertion errors on GCC 14 / C++23.
+    (debian/patches/0001-fix-fmt-join-nlohmann-json-iterator-incompatibility.patch)
+
+ -- James Deng <deng.xifeng@163.com>  Sun, 18 May 2026 11:29:00 +0800
+
 ros-jazzy-rosidlcpp-generator-cpp (0.5.0-1noble) noble; urgency=high
 
   * Backport #16 <https://github.com/TonyWelte/rosidlcpp/issues/16> (#19 <https://github.com/TonyWelte/rosidlcpp/issues/19>)
